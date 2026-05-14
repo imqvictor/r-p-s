@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    height: 100vw;
+    padding: 2rem;
+    background-image: url(assets/lizard-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card {
+    width: 400px;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255, 0.8);
+    gap: 1rem;
+    font-size: 13px;
+    font-weight: 600;
+    border: 5px solid transparent;
+    border-radius: 5px;
+    padding: 1rem;
+}
+
+.card h2,
+h3 {
+    font-size: 20px;
+}
+
+.actions {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.actions>img {
+    width: 120px;
+    padding: 5px;
+}
+
+.actions>img:hover {
+    cursor: pointer;
+    background-color: #fff;
+    border: 1px solid #000;
+}
+
+.details {
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.display {
+    width: 100%;
+    background-color: rgb(255, 160, 64);
+    padding: 0.4rem;
+}
